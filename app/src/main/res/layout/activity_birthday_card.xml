@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/bg">
+
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="331dp"
+        android:layout_height="323dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:contentDescription="Birthday image"
+        android:src="@drawable/ic_birthday_cake" />
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/bgImage"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:text="🎉 З Днем народження!"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/messageText"
+        android:layout_width="387dp"
+        android:layout_height="150dp"
+        android:layout_below="@id/titleText"
+        android:layout_marginTop="98dp"
+        android:gravity="center"
+        android:text="Бажаю солодкого життя, як найкращий торт,
+яскравих днів — як свічки на ньому,
+і щирих людей поруч — як вишеньки зверху 🍒
+Хай щастя щодня знаходить тебе саме 💛"
+        android:textSize="18sp" />
+
+</RelativeLayout>
